@@ -43,7 +43,7 @@ gh config set git_protocol https --host github.com
 # enforce rebasing instead of merging on git pull
 git config --global branch.autoSetupRebase remote
 
-export ORG=dta4
+export ORG=dns3l
 export REP=foo
 export USR=bar
 
